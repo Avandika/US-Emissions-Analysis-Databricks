@@ -4,7 +4,7 @@
 
 This project explores greenhouse gas (GHG) emissions across the United States using the 2023 emissions dataset from the Environmental Protection Agency (EPA).
 
-The analysis focuses on geographical emission distribution, emissions per person, state-level emission totals, and counties with the highest emissions.
+The analysis focuses on geographical emission distribution, emissions per person, state-level emission totals, and counties with the highest emissions. 
 
 The project uses Databricks SQL to analyse the dataset and create an interactive dashboard with multiple visualizations.
 
